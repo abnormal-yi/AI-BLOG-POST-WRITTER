@@ -1,0 +1,482 @@
+/* AI Excel SEO Blog Generator - Admin Styles v2.1 */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap');
+
+:root {
+    --gold:    #C9922A;
+    --gold-lt: #F5E6C8;
+    --brown:   #5C3D1E;
+    --dark:    #1A1209;
+    --surface: #FDFAF5;
+    --border:  #E8D9BF;
+    --text:    #2D1F0F;
+    --muted:   #8A7260;
+    --ok:      #2D7A45;
+    --err:     #C0392B;
+    --warn:    #D4860A;
+    --info:    #1A6A9A;
+    --radius:  8px;
+}
+
+/* ── Wrap ───────────────────────────────────────────────────────────────── */
+.aiesg-wrap {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    color: var(--text);
+    max-width: 1060px;
+    padding-top: 20px;
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────── */
+.aiesg-header {
+    background: linear-gradient(135deg, var(--dark) 0%, var(--brown) 100%);
+    border-radius: var(--radius) var(--radius) 0 0;
+    padding: 22px 26px 18px;
+    color: #fff;
+}
+
+.aiesg-logo {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff !important;
+    margin: 0 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.aiesg-ver {
+    font-size: 11px;
+    background: rgba(255,255,255,0.15);
+    padding: 2px 7px;
+    border-radius: 20px;
+    font-weight: 400;
+    letter-spacing: .04em;
+}
+
+/* ── Stat Cards ─────────────────────────────────────────────────────────── */
+.aiesg-stats-bar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.aiesg-stat {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: var(--radius);
+    padding: 10px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 90px;
+}
+
+.aiesg-stat-icon { font-size: 18px; }
+.aiesg-stat-val  { font-size: 26px; font-weight: 600; color: var(--gold-lt); line-height: 1.1; }
+.aiesg-stat-lbl  { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: rgba(255,255,255,.65); margin-top: 2px; }
+
+/* ── Tabs ───────────────────────────────────────────────────────────────── */
+.aiesg-tabs {
+    display: flex;
+    background: #E6D9C5;
+    overflow: hidden;
+}
+
+.aiesg-tab {
+    padding: 11px 18px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted) !important;
+    text-decoration: none !important;
+    border-right: 1px solid rgba(0,0,0,.06);
+    background: #EDE2CC;
+    transition: background .15s, color .15s;
+}
+
+.aiesg-tab:hover         { background: var(--gold-lt); color: var(--brown) !important; }
+.aiesg-tab--active       { background: var(--surface); color: var(--gold) !important; font-weight: 600; border-bottom: 3px solid var(--gold); }
+
+/* ── Flash Notice ───────────────────────────────────────────────────────── */
+.aiesg-flash {
+    padding: 12px 16px;
+    border-left: 5px solid var(--gold);
+    background: var(--gold-lt);
+    color: var(--brown);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 10px 0 0;
+    border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.aiesg-flash--success { border-color: var(--ok);   background: #EAF6EE; color: #1A4D2C; }
+.aiesg-flash--error   { border-color: var(--err);  background: #FDECEA; color: #7B1E1E; }
+.aiesg-flash--warning { border-color: var(--warn); background: #FFF8E7; color: #6B4300; }
+
+.aiesg-flash a          { color: inherit; font-weight: 600; }
+.aiesg-flash code       { background: rgba(0,0,0,.08); padding: 1px 5px; border-radius: 3px; font-size: 12px; }
+
+/* ── Content Panel ──────────────────────────────────────────────────────── */
+.aiesg-content {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: none;
+    border-radius: 0 0 var(--radius) var(--radius);
+    padding: 26px;
+    box-shadow: 0 2px 10px rgba(90,50,10,.08);
+}
+
+.aiesg-panel h2 {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--brown);
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold-lt);
+    margin-bottom: 18px;
+}
+
+.aiesg-panel h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--brown);
+}
+
+/* ── Hint Box ───────────────────────────────────────────────────────────── */
+.aiesg-hint-box {
+    background: var(--gold-lt);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    line-height: 2;
+}
+
+.aiesg-hint-box code {
+    background: rgba(0,0,0,.08);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 11.5px;
+    margin: 0 2px;
+}
+
+.aiesg-sample-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-weight: 600;
+    color: var(--brown) !important;
+    text-decoration: underline !important;
+}
+
+/* ── Settings Sections ──────────────────────────────────────────────────── */
+.aiesg-section {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 14px;
+}
+
+.aiesg-section h3 {
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    font-size: 13.5px;
+}
+
+/* WP form-table inside sections */
+.aiesg-section .form-table th { padding: 10px 0; font-weight: 500; width: 200px; }
+.aiesg-section .form-table td { padding: 8px 0; }
+.aiesg-section .form-table input[type="password"],
+.aiesg-section .form-table input[type="text"],
+.aiesg-section .form-table input[type="number"],
+.aiesg-section .form-table select {
+    border-color: var(--border) !important;
+    border-radius: var(--radius) !important;
+}
+
+/* ── Action Row ─────────────────────────────────────────────────────────── */
+.aiesg-action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.aiesg-action-row .button {
+    font-size: 13px !important;
+    border-radius: var(--radius) !important;
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+.aiesg-danger { color: var(--err) !important; border-color: var(--err) !important; }
+.aiesg-danger:hover { background: var(--err) !important; color: #fff !important; }
+
+/* ── AJAX Notice ────────────────────────────────────────────────────────── */
+.aiesg-ajax-notice {
+    padding: 10px 14px;
+    border-radius: var(--radius);
+    font-size: 13px;
+    margin-bottom: 14px;
+    border-left: 4px solid var(--gold);
+    background: var(--gold-lt);
+    color: var(--brown);
+}
+
+.aiesg-ajax-notice.is-ok   { border-color: var(--ok);  background: #EAF6EE; color: #1A4D2C; }
+.aiesg-ajax-notice.is-err  { border-color: var(--err); background: #FDECEA; color: #7B1E1E; }
+
+/* ── Activity Log ───────────────────────────────────────────────────────── */
+.aiesg-log {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: #FEFCF8;
+    font-size: 12.5px;
+}
+
+.aiesg-log-row {
+    display: flex;
+    gap: 10px;
+    padding: 7px 12px;
+    border-bottom: 1px solid var(--border);
+    align-items: flex-start;
+}
+
+.aiesg-log-row:last-child      { border-bottom: none; }
+.aiesg-log-row:hover           { background: var(--gold-lt); }
+
+.aiesg-log-time {
+    color: var(--muted);
+    font-size: 11px;
+    min-width: 130px;
+    white-space: nowrap;
+    padding-top: 1px;
+}
+
+.aiesg-log-success .aiesg-log-msg { color: var(--ok); }
+.aiesg-log-error   .aiesg-log-msg { color: var(--err); }
+.aiesg-log-warning .aiesg-log-msg { color: var(--warn); }
+.aiesg-log-info    .aiesg-log-msg { color: var(--info); }
+
+/* ── Queue Table ────────────────────────────────────────────────────────── */
+.aiesg-queue-table { margin-top: 10px; font-size: 13px; }
+.aiesg-queue-table th { background: var(--brown); color: #fff; font-weight: 500; padding: 9px 12px; }
+.aiesg-queue-table td { padding: 8px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.aiesg-queue-table tr:hover td { background: var(--gold-lt); }
+
+/* Status badges */
+.aiesg-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.aiesg-badge--queued     { background: #EAF0FF; color: #2B4ABF; }
+.aiesg-badge--processing { background: #FFF3CD; color: #7B5A00; }
+.aiesg-badge--done       { background: #EAF6EE; color: var(--ok); }
+.aiesg-badge--failed     { background: #FDECEA; color: var(--err); }
+
+/* ── Misc ───────────────────────────────────────────────────────────────── */
+.aiesg-empty { color: var(--muted); font-style: italic; padding: 12px 0; }
+
+/* Scrollbar */
+.aiesg-log::-webkit-scrollbar       { width: 5px; }
+.aiesg-log::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+/* ── Front-end article styles ───────────────────────────────────────────── */
+.aiesg-toc {
+    background: #F9F5EC;
+    border: 1px solid #E0CEAC;
+    border-left: 4px solid var(--gold);
+    padding: 14px 18px;
+    margin-bottom: 24px;
+    border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.aiesg-toc-title { margin: 0 0 8px; }
+.aiesg-toc ol    { margin: 0; padding-left: 20px; }
+.aiesg-toc ol li { margin-bottom: 3px; }
+.aiesg-toc ol li a { color: var(--brown); text-decoration: none; }
+.aiesg-toc ol li a:hover { color: var(--gold); text-decoration: underline; }
+
+.aiesg-figure       { margin: 22px 0; text-align: center; }
+.aiesg-img          { max-width: 100%; height: auto; border-radius: var(--radius); box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.aiesg-figure figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; font-style: italic; }
+
+.aiesg-faq-section  { background: #F9F5EC; border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 22px; margin-top: 28px; }
+.aiesg-faq          { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+.aiesg-faq:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.aiesg-faq h3       { font-size: 14px; color: var(--brown); margin-bottom: 4px; }
+
+/* ── Queue action buttons ────────────────────────────────────────────────── */
+.aiesg-row-actions { white-space: nowrap; }
+.aiesg-row-actions .button-small { font-size: 11px !important; padding: 2px 6px !important; margin-right: 3px; }
+.aiesg-regen-btn  { color: #1A6A9A !important; border-color: #1A6A9A !important; }
+.aiesg-regen-btn:hover { background: #1A6A9A !important; color: #fff !important; }
+.aiesg-delete-btn { color: var(--err) !important; border-color: var(--err) !important; }
+.aiesg-delete-btn:hover { background: var(--err) !important; color: #fff !important; }
+
+/* ── API key warning banner ─────────────────────────────────────────────── */
+.aiesg-warn-banner {
+    background: #FFF3CD;
+    border: 1px solid #FBBF24;
+    border-left: 5px solid #D97706;
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    font-size: 13.5px;
+    color: #6B4300;
+    line-height: 1.5;
+}
+
+.aiesg-warn-banner a { color: #6B4300; text-decoration: underline; }
+
+/* ── Queue action buttons ────────────────────────────────────────────────── */
+.aiesg-row-actions { white-space: nowrap; }
+.aiesg-row-actions .button-small { margin-right: 4px; font-size: 11px !important; padding: 2px 7px !important; }
+
+/* ── Provider selector ───────────────────────────────────────────────────── */
+.aiesg-provider-box label { display: block; padding: 6px 0; font-size: 13px; cursor: pointer; }
+.aiesg-provider-box label:hover { color: var(--brown); }
+
+.aiesg-free-badge {
+    display: inline-block;
+    background: #22C55E;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 20px;
+    letter-spacing: .06em;
+    vertical-align: middle;
+    margin: 0 4px;
+}
+
+/* ── Gemini how-to box ───────────────────────────────────────────────────── */
+.aiesg-gemini-howto {
+    background: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    border-left: 4px solid #3B82F6;
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 14px;
+    color: #1E40AF;
+}
+
+.aiesg-gemini-howto a { color: #1D4ED8; font-weight: 600; }
+
+/* ── Dim inactive provider ───────────────────────────────────────────────── */
+#aiesg-openai-section,
+#aiesg-gemini-section { transition: opacity .2s; }
+
+/* ── OpenRouter hint box ─────────────────────────────────────────────────── */
+.aiesg-gemini-howto code {
+    background: rgba(0,0,0,.1);
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+/* ── Provider radio labels ───────────────────────────────────────────────── */
+.aiesg-provider-radio {
+    display: block !important;
+    padding: 7px 10px !important;
+    margin-bottom: 4px !important;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: #fff;
+    cursor: pointer;
+    transition: background .15s, border-color .15s;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+}
+
+.aiesg-provider-radio:has(input:checked) {
+    background: var(--gold-lt);
+    border-color: var(--gold);
+}
+
+.aiesg-provider-radio input[type="radio"] { margin-right: 8px; }
+
+/* ── Inactive provider section ───────────────────────────────────────────── */
+#aiesg-gemini-section,
+#aiesg-openrouter-section,
+#aiesg-openai-section { transition: opacity .2s; }
+
+/* ── Schedule Preview Box ────────────────────────────────────────────────── */
+.aiesg-schedule-preview {
+    background: linear-gradient(135deg, #1A1209 0%, #5C3D1E 100%);
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    color: #fff;
+}
+
+.aiesg-time-display {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.aiesg-clock { font-size: 28px; }
+
+.aiesg-time-display strong { font-size: 14px; color: var(--gold-lt); }
+.aiesg-time-display small  { font-size: 12px; color: rgba(255,255,255,.7); margin-top: 2px; display: block; }
+.aiesg-time-display small strong { color: #fff; }
+
+/* ── Time Picker ─────────────────────────────────────────────────────────── */
+.aiesg-time-picker {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.aiesg-time-picker select {
+    border: 2px solid var(--gold) !important;
+    border-radius: var(--radius) !important;
+    padding: 6px 10px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    background: #fff !important;
+    color: var(--brown) !important;
+}
+
+.aiesg-time-picker select:focus {
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(201,146,42,0.2) !important;
+}
+
+/* ── Next Batch Info Bar ─────────────────────────────────────────────────── */
+.aiesg-next-batch-bar {
+    background: var(--gold-lt);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: var(--radius);
+    padding: 10px 16px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: var(--brown);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.aiesg-next-batch-bar strong { color: var(--dark); }
+.aiesg-pipe { color: var(--border); font-size: 16px; }
+.aiesg-change-time {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--muted) !important;
+    text-decoration: none !important;
+    white-space: nowrap;
+}
+.aiesg-change-time:hover { color: var(--gold) !important; }
